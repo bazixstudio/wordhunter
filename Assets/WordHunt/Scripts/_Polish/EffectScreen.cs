@@ -12,7 +12,7 @@ namespace WorldHunt
         void Start()
         {
 
-            GameController.Finish += Finish;
+            UIGame.Finish += Finish;
 
         }
 
@@ -25,7 +25,7 @@ namespace WorldHunt
 
         private void OnDestroy()
         {
-            GameController.Finish -= Finish;
+            UIGame.Finish -= Finish;
         }
     }
 }

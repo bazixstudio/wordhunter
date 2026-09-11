@@ -25,8 +25,8 @@ namespace WorldHunt
 
             instance = this;
 
-            GameController.FoundWord += FoundWord;
-            GameController.Finish += PlayFinish;
+            UIGame.FoundWord += FoundWord;
+            UIGame.Finish += PlayFinish;
         }
 
         void Start()
@@ -59,8 +59,8 @@ namespace WorldHunt
 
         private void OnDestroy()
         {
-            GameController.FoundWord -= FoundWord;
-            GameController.Finish -= PlayFinish;
+            UIGame.FoundWord -= FoundWord;
+            UIGame.Finish -= PlayFinish;
         }
     }
 }

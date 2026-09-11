@@ -8,36 +8,17 @@ namespace WorldHunt
 {
     public class MenuScript : MonoBehaviour
     {
-
-        private CanvasGroup canvas;
-
-        public Button[] buttons;
-        public TextAsset[] themes;
-
         public Transform miniMenu;
 
-        private void Start()
+        private Canvas canvas;
+        private void Awake()
         {
-            canvas = GetComponent<CanvasGroup>();
-            canvas.alpha = 1;
-
-            for (int i = 0; i < buttons.Length; i++)
-            {
-                int index = i;
-                buttons[index].onClick.AddListener(() => StartGame(index));
-                // buttons[index].GetComponentInChildren<Text>().text = themes[index].name.ToUpper();
-            }
+            canvas = GetComponent<Canvas>();
         }
-
-        public void StartGame(int index)
+        public void OnLevelMode()
         {
-
-            GameController.instance.wordsSource = themes[index];
-            GameController.instance.Setup();
-
-            canvas.alpha = 0;
-            canvas.blocksRaycasts = false;
-
+            UIController.Instance.uiGame.LoadLevel();
+            UIController.Instance.ShowGame();
         }
 
         public void Home()

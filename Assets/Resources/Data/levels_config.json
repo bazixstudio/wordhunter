@@ -1,0 +1,628 @@
+﻿[
+  {
+    "LevelId": 1,
+    "Mode": "Normal",
+    "TargetCategory": "حیوانات",
+    "TargetSubcategory": "وحشی, چهارپایان",
+    "Words": [
+      "ببر",
+      "شیر"
+    ]
+  },
+  {
+    "LevelId": 2,
+    "Mode": "Normal",
+    "TargetCategory": "هنر و رسانه",
+    "TargetSubcategory": "رنگ ها",
+    "Words": [
+      "آبی",
+      "زرد",
+      "سفید"
+    ]
+  },
+  {
+    "LevelId": 3,
+    "Mode": "Normal",
+    "TargetCategory": "خوراکی و نوشیدنی",
+    "TargetSubcategory": "میوه ها",
+    "Words": [
+      "خیار",
+      "موز",
+      "هندوانه"
+    ]
+  },
+  {
+    "LevelId": 4,
+    "Mode": "Normal",
+    "TargetCategory": "اشیا",
+    "TargetSubcategory": "لوازم خانه",
+    "Words": [
+      "بخاری",
+      "تابلو",
+      "ساعت",
+      "صندلی"
+    ]
+  },
+  {
+    "LevelId": 5,
+    "Mode": "Normal",
+    "TargetCategory": "جغرافیا و طبیعت",
+    "TargetSubcategory": "آب و هوا",
+    "Words": [
+      "آفتابی",
+      "ابری",
+      "کویری"
+    ]
+  },
+  {
+    "LevelId": 6,
+    "Mode": "Normal",
+    "TargetCategory": "مشاغل",
+    "TargetSubcategory": "آموزشی",
+    "Words": [
+      "استاد",
+      "معلم",
+      "ناظم"
+    ]
+  },
+  {
+    "LevelId": 7,
+    "Mode": "Normal",
+    "TargetCategory": "جغرافیا و طبیعت",
+    "TargetSubcategory": "کشور ها",
+    "Words": [
+      "آمریکا",
+      "قطر",
+      "هند",
+      "کوبا"
+    ]
+  },
+  {
+    "LevelId": 8,
+    "Mode": "Normal",
+    "TargetCategory": "ورزش و سرگرمی",
+    "TargetSubcategory": "رشته های ورزشی",
+    "Words": [
+      "فوتبال",
+      "والیبال",
+      "کشتی"
+    ]
+  },
+  {
+    "LevelId": 9,
+    "Mode": "Normal",
+    "TargetCategory": "تکنلوژی",
+    "TargetSubcategory": "صوتی و تصویری",
+    "Words": [
+      "بلندگو",
+      "رادیو",
+      "ضبط",
+      "هدست"
+    ]
+  },
+  {
+    "LevelId": 10,
+    "Mode": "Normal",
+    "TargetCategory": "اعضای بدن",
+    "TargetSubcategory": "اندام های داخلی",
+    "Words": [
+      "قلب",
+      "معده",
+      "مغز",
+      "نای"
+    ]
+  },
+  {
+    "LevelId": 11,
+    "Mode": "Normal",
+    "TargetCategory": "حیوانات",
+    "TargetSubcategory": "اهلی, پرندگان",
+    "Words": [
+      "خروس",
+      "طوطی",
+      "غاز",
+      "مرغ"
+    ]
+  },
+  {
+    "LevelId": 12,
+    "Mode": "EsmFamil",
+    "TargetLetter": "م",
+    "TargetCategory": "اسم و فامیل",
+    "Words": [
+      "مجید",
+      "محمد",
+      "مرتضوی",
+      "مریم"
+    ]
+  },
+  {
+    "LevelId": 13,
+    "Mode": "Normal",
+    "TargetCategory": "جغرافیا و طبیعت",
+    "TargetSubcategory": "شهر ها",
+    "Words": [
+      "ایلام",
+      "تبریز",
+      "تهران",
+      "یزد"
+    ]
+  },
+  {
+    "LevelId": 14,
+    "Mode": "Normal",
+    "TargetCategory": "اشیا",
+    "TargetSubcategory": "اتاق خواب",
+    "Words": [
+      "تخت",
+      "تشک",
+      "پتو",
+      "کمد"
+    ]
+  },
+  {
+    "LevelId": 15,
+    "Mode": "Normal",
+    "TargetCategory": "حیوانات",
+    "TargetSubcategory": "حشرات و خزنده",
+    "Words": [
+      "تمساح",
+      "زالو",
+      "زنبور",
+      "مار",
+      "ملخ"
+    ]
+  },
+  {
+    "LevelId": 16,
+    "Mode": "Normal",
+    "TargetCategory": "اعضای بدن",
+    "TargetSubcategory": "استخوان و اسکلت",
+    "Words": [
+      "جمجمه",
+      "دندان",
+      "دنده",
+      "ران",
+      "کمر"
+    ]
+  },
+  {
+    "LevelId": 17,
+    "Mode": "Normal",
+    "TargetCategory": "تکنلوژی",
+    "TargetSubcategory": "وسایل برقی",
+    "Words": [
+      "اتو",
+      "تلویزیون",
+      "شارژر",
+      "مودم"
+    ]
+  },
+  {
+    "LevelId": 18,
+    "Mode": "Normal",
+    "TargetCategory": "ورزش و سرگرمی",
+    "TargetSubcategory": "تجهیزات ورزشی",
+    "Words": [
+      "توپ",
+      "حلقه",
+      "دستکش",
+      "دمبل",
+      "راکت"
+    ]
+  },
+  {
+    "LevelId": 19,
+    "Mode": "Normal",
+    "TargetCategory": "خوراکی و نوشیدنی",
+    "TargetSubcategory": "غذا",
+    "Words": [
+      "آبگوشت",
+      "آش",
+      "تهچین",
+      "سوپ",
+      "قیمه"
+    ]
+  },
+  {
+    "LevelId": 20,
+    "Mode": "Normal",
+    "TargetCategory": "جغرافیا و طبیعت",
+    "TargetSubcategory": "فضا و نجوم",
+    "Words": [
+      "آسمان",
+      "زحل",
+      "زمین",
+      "عطارد",
+      "ماه"
+    ]
+  },
+  {
+    "LevelId": 21,
+    "Mode": "Normal",
+    "TargetCategory": "اعضای بدن",
+    "TargetSubcategory": "صورت و سر",
+    "Words": [
+      "دهان",
+      "ریش",
+      "زبان",
+      "لب",
+      "مو"
+    ]
+  },
+  {
+    "LevelId": 22,
+    "Mode": "Normal",
+    "TargetCategory": "اشیا",
+    "TargetSubcategory": "ابزارآلات",
+    "Words": [
+      "آچار",
+      "بیل",
+      "دریل",
+      "سیم"
+    ]
+  },
+  {
+    "LevelId": 23,
+    "Mode": "Normal",
+    "TargetCategory": "مشاغل",
+    "TargetSubcategory": "نظامی و امنیتی",
+    "Words": [
+      "بادیگارد",
+      "خلبان",
+      "سرباز",
+      "سردار",
+      "پلیس"
+    ]
+  },
+  {
+    "LevelId": 24,
+    "Mode": "Normal",
+    "TargetCategory": "هنر و رسانه",
+    "TargetSubcategory": "ادبیات",
+    "Words": [
+      "تخلص",
+      "داستان",
+      "درام",
+      "ردیف",
+      "رمان"
+    ]
+  },
+  {
+    "LevelId": 25,
+    "Mode": "EsmFamil",
+    "TargetLetter": "ب",
+    "TargetCategory": "اشیا",
+    "Words": [
+      "بالش",
+      "بخاری",
+      "بشقاب"
+    ]
+  },
+  {
+    "LevelId": 26,
+    "Mode": "Normal",
+    "TargetCategory": "ورزش و سرگرمی",
+    "TargetSubcategory": "بازی های ویدیویی",
+    "Words": [
+      "اتاری",
+      "دسته",
+      "سگا",
+      "کنسول",
+      "گیمر"
+    ]
+  },
+  {
+    "LevelId": 27,
+    "Mode": "Normal",
+    "TargetCategory": "مشاغل",
+    "TargetSubcategory": "پزشکی و سلامت",
+    "Words": [
+      "جراح",
+      "داروساز",
+      "دکتر",
+      "روانشناس"
+    ]
+  },
+  {
+    "LevelId": 28,
+    "Mode": "Normal",
+    "TargetCategory": "حیوانات",
+    "TargetSubcategory": "وحشی, پرندگان",
+    "Words": [
+      "شاهین",
+      "عقاب",
+      "قرقی",
+      "کلاغ"
+    ]
+  },
+  {
+    "LevelId": 29,
+    "Mode": "Normal",
+    "TargetCategory": "هنر و رسانه",
+    "TargetSubcategory": "سینما",
+    "Words": [
+      "دیالوگ",
+      "فیلم",
+      "مستند",
+      "کمدی"
+    ]
+  },
+  {
+    "LevelId": 30,
+    "Mode": "Normal",
+    "TargetCategory": "خوراکی و نوشیدنی",
+    "TargetSubcategory": "لبنیات",
+    "Words": [
+      "بستنی",
+      "دوغ",
+      "سرشیر",
+      "پنیر",
+      "کره"
+    ]
+  },
+  {
+    "LevelId": 31,
+    "Mode": "Normal",
+    "TargetCategory": "اشیا",
+    "TargetSubcategory": "اتاق خواب",
+    "Words": [
+      "آینه",
+      "تشک",
+      "پتو",
+      "کمد"
+    ]
+  },
+  {
+    "LevelId": 32,
+    "Mode": "Normal",
+    "TargetCategory": "تکنلوژی",
+    "TargetSubcategory": "ارتباطات",
+    "Words": [
+      "آنتن",
+      "بیسیم",
+      "تلفن",
+      "رادار",
+      "گوشی"
+    ]
+  },
+  {
+    "LevelId": 33,
+    "Mode": "Normal",
+    "TargetCategory": "اعضای بدن",
+    "TargetSubcategory": "صورت و سر",
+    "Words": [
+      "ابرو",
+      "بینی",
+      "دندان",
+      "لب",
+      "چانه"
+    ]
+  },
+  {
+    "LevelId": 34,
+    "Mode": "Normal",
+    "TargetCategory": "جغرافیا و طبیعت",
+    "TargetSubcategory": "عناصر طبیعت",
+    "Words": [
+      "آبشار",
+      "آتشفشان",
+      "آسمان",
+      "اقیانوس",
+      "باد",
+      "دره",
+      "دریا"
+    ]
+  },
+  {
+    "LevelId": 35,
+    "Mode": "Normal",
+    "TargetCategory": "مشاغل",
+    "TargetSubcategory": "هنر و فرهنگی",
+    "Words": [
+      "بازیگر",
+      "خبرنگار",
+      "خواننده",
+      "شاعر",
+      "عکاس"
+    ]
+  },
+  {
+    "LevelId": 36,
+    "Mode": "Normal",
+    "TargetCategory": "خوراکی و نوشیدنی",
+    "TargetSubcategory": "سبزیجات",
+    "Words": [
+      "اسفناج",
+      "بادمجان",
+      "ذرت",
+      "قارچ",
+      "کلم"
+    ]
+  },
+  {
+    "LevelId": 37,
+    "Mode": "Normal",
+    "TargetCategory": "حیوانات",
+    "TargetSubcategory": "اهلی, چهارپایان",
+    "Words": [
+      "اسب",
+      "بره",
+      "خرگوش",
+      "خوک"
+    ]
+  },
+  {
+    "LevelId": 38,
+    "Mode": "Normal",
+    "TargetCategory": "هنر و رسانه",
+    "TargetSubcategory": "هنر های تجسمی",
+    "Words": [
+      "انیمیشن",
+      "عکاسی",
+      "نقاشی",
+      "نگارگری"
+    ]
+  },
+  {
+    "LevelId": 39,
+    "Mode": "Normal",
+    "TargetCategory": "اعضای بدن",
+    "TargetSubcategory": "دست و پا",
+    "Words": [
+      "آرنج",
+      "ران",
+      "زانو",
+      "شست",
+      "مچ"
+    ]
+  },
+  {
+    "LevelId": 40,
+    "Mode": "EsmFamil",
+    "TargetLetter": "ا",
+    "TargetCategory": "جغرافیا و طبیعت",
+    "Words": [
+      "آبشار",
+      "اسپانیا",
+      "ایران"
+    ]
+  },
+  {
+    "LevelId": 41,
+    "Mode": "Normal",
+    "TargetCategory": "ورزش و سرگرمی",
+    "TargetSubcategory": "رشته های ورزشی",
+    "Words": [
+      "بوکس",
+      "تکواندو",
+      "جودو",
+      "شطرنج",
+      "شنا"
+    ]
+  },
+  {
+    "LevelId": 42,
+    "Mode": "Normal",
+    "TargetCategory": "حیوانات",
+    "TargetSubcategory": "اهلی, پرندگان",
+    "Words": [
+      "اردک",
+      "بوقلمون",
+      "جوجه",
+      "قناری",
+      "کبوتر"
+    ]
+  },
+  {
+    "LevelId": 43,
+    "Mode": "Normal",
+    "TargetCategory": "جغرافیا و طبیعت",
+    "TargetSubcategory": "آب و هوا",
+    "Words": [
+      "ابری",
+      "استوایی",
+      "خشک",
+      "رطوبت",
+      "سرما",
+      "شرجی"
+    ]
+  },
+  {
+    "LevelId": 44,
+    "Mode": "Normal",
+    "TargetCategory": "اشیا",
+    "TargetSubcategory": "آشپزخانه",
+    "Words": [
+      "آبکش",
+      "توستر",
+      "رنده",
+      "سماور",
+      "سینی",
+      "فریزر"
+    ]
+  },
+  {
+    "LevelId": 45,
+    "Mode": "Normal",
+    "TargetCategory": "حیوانات",
+    "TargetSubcategory": "آبزیان, وحشی",
+    "Words": [
+      "خرچنگ",
+      "دلفین",
+      "صدف",
+      "میگو",
+      "نهنگ",
+      "وال"
+    ]
+  },
+  {
+    "LevelId": 46,
+    "Mode": "Normal",
+    "TargetCategory": "هنر و رسانه",
+    "TargetSubcategory": "رنگ ها",
+    "Words": [
+      "زرشکی",
+      "قرمز",
+      "قهوه ای",
+      "مشکی",
+      "نارنجی",
+      "یشمی"
+    ]
+  },
+  {
+    "LevelId": 47,
+    "Mode": "Normal",
+    "TargetCategory": "جغرافیا و طبیعت",
+    "TargetSubcategory": "آب و هوا, عناصر طبیعت",
+    "Words": [
+      "صاعقه",
+      "طوفان",
+      "مه",
+      "نسیم",
+      "گردباد",
+      "گرما"
+    ]
+  },
+  {
+    "LevelId": 48,
+    "Mode": "Normal",
+    "TargetCategory": "تکنلوژی",
+    "TargetSubcategory": "کامپیوتر",
+    "Words": [
+      "فن",
+      "لپتاپ",
+      "مانیتور",
+      "موس",
+      "میکروفون",
+      "هارد"
+    ]
+  },
+  {
+    "LevelId": 49,
+    "Mode": "Normal",
+    "TargetCategory": "جغرافیا و طبیعت",
+    "TargetSubcategory": "شهر ها",
+    "Words": [
+      "ساری",
+      "سمنان",
+      "شیراز",
+      "قزوین",
+      "قم",
+      "همدان"
+    ]
+  },
+  {
+    "LevelId": 50,
+    "Mode": "EsmFamil",
+    "TargetLetter": "پ",
+    "TargetCategory": "اسم و فامیل",
+    "Words": [
+      "پروین",
+      "پریسا",
+      "پناهی",
+      "پویان",
+      "پژمان"
+    ]
+  }
+]

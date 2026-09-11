@@ -15,12 +15,14 @@ namespace WorldHunt
         private void Awake()
         {
             instance = this;
-            GameController.FoundWord += SetLineRenderer;
+            UIGame.FoundWord += SetLineRenderer;
+
+            UIGame.Finish += ClearLine;
         }
 
         void SetLineRenderer(RectTransform t1, RectTransform t2)
         {
-
+            Debug.Log("SetLineRenderer");
             GameObject line = Instantiate(lineRendererPrefab, transform);
 
             var lr = line.GetComponent<LineRenderer>();
@@ -57,12 +59,15 @@ namespace WorldHunt
             line.transform.localScale = Vector3.zero;
             line.transform.DOScale(1f, 0.3f).SetEase(Ease.OutBack);
 
-
         }
-
+        private void ClearLine()
+        {
+            foreach(Transform line in transform)
+                Destroy(line.gameObject);
+        }
         private void OnDestroy()
         {
-            GameController.FoundWord -= SetLineRenderer;
+            UIGame.FoundWord -= SetLineRenderer;
         }
     }
 }
